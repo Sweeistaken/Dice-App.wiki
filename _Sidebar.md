@@ -1,1 +1,1 @@
-[Home](https://github.com/Sweeistaken/Dice-App/wiki)
+### [Home](https://github.com/Sweeistaken/Dice-App/wiki)
