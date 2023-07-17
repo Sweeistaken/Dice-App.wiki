@@ -3,7 +3,7 @@
 
 There are 6 key parts:
 
-1. Roll the di(c)e
+1. Roll the dice
 2. Amount of dice.
 3. The amount of sides each die has.
 4. use simple images of the dice.
