@@ -1,4 +1,3 @@
-<h1>How to use?</h1>
 <img width="30%" src="https://swee.pythonanywhere.com/fastfile/dice-co.png-github"></img>
 
 There are 6 key parts:
