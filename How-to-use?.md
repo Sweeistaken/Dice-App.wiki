@@ -1,3 +1,4 @@
+### Here's a screenshot labeled with numbers.
 <img width="30%" src="https://swee.pythonanywhere.com/fastfile/dice-co.png-github"></img>
 
 There are 6 key parts:
