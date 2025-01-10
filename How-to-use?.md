@@ -1,5 +1,5 @@
 ### Here's a screenshot labeled with numbers.
-<img width="30%" src="https://swee.pythonanywhere.com/fastfile/dice-co.png-github"></img>
+![329884855-c7ab79ab-54e1-4db7-bfd7-5168644a7f1f](https://github.com/user-attachments/assets/b6b3fe21-7060-4fc1-9172-17c336c604f8)
 
 There are 6 key parts:
 
